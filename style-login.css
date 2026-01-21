@@ -1,0 +1,156 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    /* background-color: #003; */
+    background-image: url(../images/gallery/4.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* display: flex; */
+    /* background-attachment: fixed; */
+}
+
+.fieldset {
+    /* padding: 0px 25px; */
+    padding-left: 5px;
+    padding-right: 25px;
+}
+
+form {
+    width: 350px;
+    /* margin: 200px auto; */
+
+    padding: 0 20px;
+    background-color: transparent;
+    text-align: center;
+    color: #fff;
+    margin-top: 200px;
+    margin-left: 400px;
+    background: linear-gradient(to top ,rgba(141, 131, 131, 0.5),rgba(29, 170, 123, 0.5));
+
+}
+
+.input1 {
+    width: 94%;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    background-color: transparent;
+    text-align: center;
+}
+
+.input2 {
+    width: 60%;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 20px;
+    background-color: rgb(188, 188, 207);
+}
+
+.input1::placeholder {
+    color: #fff;
+}
+
+.input1:focus {
+    color: #fff;
+}
+
+.input2:hover {
+    background-color: #fff;
+    border: #000 solid 4px;
+}
+a{
+    margin-bottom: 30px;
+    color: #fff;
+    text-decoration: none;
+}
+header{
+    display: flex;
+    justify-content: space-between;/*يجعل الشعار في اليسار ولنص في اليمين*/
+    align-items: center; /*تجعل العناصر والشعار في نفس السطر*/
+    width: 80%;
+    margin: auto;
+    padding: 20px 0px;
+    
+  
+  }
+  .logo{
+    width: 40px;
+  }
+  ul li{  /*التحكم ب العناوين*/
+    display: inline-block;/*تجعل العناصر جنب بعض*/
+  
+  }
+  ul li a{      /*التحكم بالخطوط*/
+    color: white;
+    text-decoration: none;/*حذف الخط التلقائي من تحت الكلمات*/
+    margin: 0px 10px;
+    border: 3px white solid;
+    border-radius: 20px;
+    padding: 5px;
+  }
+   a:hover{
+    background-color: white ;
+    border: 4px red solid ;
+    border-radius: 20px;
+    color: black;
+  }
+  .content{
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+    /**/
+  }
+  .content .text{
+    width: 40%;
+    color: white;
+  
+  }
+  .content .text h2{
+    font-size: 40px;
+    text-transform: uppercase;
+  }
+  .content .text p{
+    font-size: 18px;
+    margin: 20px 0px;
+  }
+  .content .text a{
+    text-decoration: none;
+    background-color: aliceblue;
+    color: #000;
+    padding: 8px 15px;
+    border-radius: 20px;
+  
+  }
+  .content .image{
+    width: 30%;
+    /* transform: rotate(-10deg); */
+    /* transform: skew(-20deg); */
+    
+  
+  }
+  .content .image .img{
+    width: 180px;
+  }
+  .icons{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    /* transform: translateX(-50%); */
+  }
+  .icons img{
+    width: 40px;
+    transition: 0.5;
+    cursor: pointer;
+  }
+  .icons img:hover{
+    transform: scale(1.2);
+  }
+  /*تنسيق صفحة الدخول*/
+
+  
